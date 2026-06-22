@@ -1,0 +1,6 @@
+CREATE TABLE images (
+    id SERIAL PRIMARY KEY,
+    image_name VARCHAR(100) UNIQUE NOT NULL,
+    image_data TEXT NOT NULL,
+    created_at TIMESTAMP DEFAULT CURRENT_TIMESTAMP
+);
